@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "description": "Map platform-neutral capability names to the current host's real tools. Empty tool means the host has not declared that capability yet.",
+  "capabilities": {
+    "read": { "tool": "", "host_arguments": "" },
+    "write": { "tool": "", "host_arguments": "" },
+    "edit": { "tool": "", "host_arguments": "" },
+    "web_search": { "tool": "", "host_arguments": "" },
+    "web_fetch": { "tool": "", "host_arguments": "" },
+    "shell": { "tool": "", "host_arguments": "" },
+    "code_exec": { "tool": "", "host_arguments": "" },
+    "subagent": { "tool": "", "host_arguments": "" },
+    "skill_invoke": { "tool": "", "host_arguments": "" },
+    "image_gen": { "tool": "", "host_arguments": "" },
+    "tts": { "tool": "", "host_arguments": "" },
+    "browser": { "tool": "", "host_arguments": "" }
+  }
+}

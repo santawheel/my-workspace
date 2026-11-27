@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "description": "Separates role execution instructions (agents/*.md, unchanged) from platform dispatch. Multi-agent and single-agent modes preserve the same role order, quality gates and outputs.",
+  "roles": [
+    {
+      "id": "blog-researcher",
+      "contract": "roles/blog-researcher.md",
+      "instruction": "agents/blog-researcher.md",
+      "responsibility": "Current statistics, tiered sources, image candidates, competitive gaps",
+      "capabilities": ["web_search", "web_fetch", "read"],
+      "writes_files": false
+    },
+    {
+      "id": "blog-writer",
+      "contract": "roles/blog-writer.md",
+      "instruction": "agents/blog-writer.md",
+      "responsibility": "Template-based answer-first drafting with citations and summary boxes",
+      "capabilities": ["read", "write", "edit"],
+      "writes_files": true
+    },
+    {
+      "id": "blog-seo",
+      "contract": "roles/blog-seo.md",
+      "instruction": "agents/blog-seo.md",
+      "responsibility": "On-page SEO validation: title, meta, headings, links, alt, OG",
+      "capabilities": ["read"],
+      "writes_files": false
+    },
+    {
+      "id": "blog-reviewer",
+      "contract": "roles/blog-reviewer.md",
+      "instruction": "agents/blog-reviewer.md",
+      "responsibility": "Blocking 5-category 100-point review, P0 checks, nonce-bound scorecard",
+      "capabilities": ["read"],
+      "writes_files": false,
+      "blocking": true,
+      "minimum_score": 90,
+      "zero_p0": true
+    },
+    {
+      "id": "blog-translator",
+      "contract": "roles/blog-translator.md",
+      "instruction": "agents/blog-translator.md",
+      "responsibility": "Format-preserving SEO translation and localization",
+      "capabilities": ["read", "write", "edit"],
+      "writes_files": true,
+      "conditional": "only for translate/localize/multilingual tasks"
+    }
+  ],
+  "multi-agent": {
+    "requires": "subagent capability",
+    "bindings": {
+      "blog-researcher": {
+        "spawn": "derive child agent with agents/blog-researcher.md as full instruction",
+        "input": "task brief + resolved context roots + research-only scope",
+        "output": "structured research findings; return as text to orchestrator"
+      },
+      "blog-writer": {
+        "spawn": "derive child agent with agents/blog-writer.md as full instruction",
+        "input": "outline + template + research packet (text or absolute path)",
+        "output": "draft written to draft folder D"
+      },
+      "blog-seo": {
+        "spawn": "derive child agent with agents/blog-seo.md as full instruction",
+        "input": "draft path + reference roots",
+        "output": "SEO checklist as text"
+      },
+      "blog-reviewer": {
+        "spawn": "derive child agent with agents/blog-reviewer.md as full instruction",
+        "input": "draft path + nonce from blog_preflight.py --init-review-nonce",
+        "output": "verbatim scorecard with Nonce and BLOCKING line; orchestrator saves review.md"
+      },
+      "blog-translator": {
+        "spawn": "derive child agent with agents/blog-translator.md as full instruction",
+        "input": "source file + target locale + reference roots",
+        "output": "translated file preserving markdown/MDX/HTML/frontmatter/schema"
+      }
+    },
+    "rule": "Child agents never call skills or run helpers; orchestrator executes all scripts and hands results back as text or file paths. Source: skills/blog/references/orchestration-details.md."
+  },
+  "single-agent": {
+    "trigger": "platform exposes no subagent capability",
+    "sequence": [
+      {"step": 1, "role": "blog-researcher", "skip_if": "task does not require research"},
+      {"step": 2, "role": "blog-writer", "skip_if": "task does not produce a draft"},
+      {"step": 3, "role": "blog-seo", "skip_if": "task does not produce a draft"},
+      {"step": 4, "role": "blog-reviewer", "skip_if": null, "blocking": true},
+      {"step": 5, "role": "blog-translator", "skip_if": "task is not translate/localize/multilingual"}
+    ],
+    "rules": [
+      "Emit [ROLE: blog-<role>] at the start of every phase and the role's complete output at its end.",
+      "Emit [HANDOFF: from -> to | artifact path] between phases; the audit trail is mandatory.",
+      "Never compress or omit a role's output format because no child agent is present.",
+      "Re-read the full original instruction for each role; do not rely on memory from a previous phase.",
+      "Reviewer phase must re-score strictly from agents/blog-reviewer.md; writing-phase self-assessment is not admissible.",
+      "The nonce is generated only by scripts/blog_preflight.py --init-review-nonce; never self-issued.",
+      "All five gates and the >=90 / zero-P0 / 3-iteration rules from blog-delivery-contract.md still apply."
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "2.0",
+  "description": "Platform-neutral variable contract for ai-blog-writer-skills. All runtime code, tests and docs use these canonical names only. No host-specific aliases remain.",
+  "canonical": {
+    "BLOG_SKILL_ROOT": "Absolute root of the currently executing skill module (e.g. .../skills/blog-write).",
+    "BLOG_SKILLS_DIR": "Absolute root containing all skill modules (e.g. .../skills).",
+    "BLOG_SCRIPT_DIR": "Absolute root of trusted executable helpers (e.g. .../scripts). Never resolve from CWD.",
+    "BLOG_RUNTIME_DIR": "Absolute persistent runtime/credentials root (browser state, caches, review state).",
+    "BLOG_REFERENCE_ROOT": "Absolute root of shared references (BLOG_SKILLS_DIR/blog/references).",
+    "BLOG_TEMPLATE_ROOT": "Absolute root of shared templates (BLOG_SKILLS_DIR/blog/templates)."
+  },
+  "supporting_variables": [
+    "BLOG_REF",
+    "BLOG_URL",
+    "BLOG_REPO",
+    "BLOG_VERSION",
+    "BLOG_SKIP_PIP",
+    "BLOG_REVIEW_STATE_DIR",
+    "BLOG_TOOLS_JSON",
+    "BLOG_FLOW_REFERENCES_DIR",
+    "BLOG_LOAD_UNTRUSTED_HELPER",
+    "BLOG_REQUIRE_BROWSER",
+    "BLOG_TEST_ALLOW_ANY_BASENAME",
+    "BLOG_TEST_FAIL_AFTER_COPY",
+    "BLOG_TEST_FAIL_AFTER_DELETE",
+    "BLOG_TEST_BOOTSTRAP_GUID",
+    "BLOG_TEST_PIP_GUID",
+    "BLOG_BRAIN_INSTALL_HOME"
+  ],
+  "platforms": {
+    "workbuddy": {
+      "note": "Skill runtime injects BLOG_SKILL_ROOT; use adapters/resolve.py for the remaining roots."
+    },
+    "kimi": {
+      "note": "Skill runtime injects BLOG_SKILL_ROOT; single-agent mode is the default."
+    },
+    "qoder": {
+      "note": "Requires shell capability for Gate 1 capability discovery."
+    },
+    "generic": {
+      "note": "Any platform may run adapters/resolve.py --root <install-dir> to obtain all canonical absolute paths."
+    }
+  },
+  "resolution_rules": [
+    "All six canonical variables must resolve to absolute paths before execution.",
+    "No fallback to the current working directory for executable helpers or bundled references.",
+    "An operator may override a root only with another trusted absolute path.",
+    "Reference files and agent prompts do not receive host substitution; pass resolved paths explicitly."
+  ]
+}

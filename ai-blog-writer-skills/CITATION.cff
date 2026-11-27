@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: ai-blog-writer-skills
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Daniel
+    family-names: Agrici
+    alias: AgriciDaniel
+repository-code: "https://github.com/xiaohongaiweno/my-workspace/tree/main/ai-blog-writer-skills"
+url: "https://ai-blog-writer-skills.md"
+license: MIT
+version: 2.3.2
+date-released: "2026-11-03"
+keywords:
+  - agent-skills
+  - blog
+  - seo
+  - geo
+  - aeo
+  - ai-citations
+  - content-optimization
+  - e-e-a-t
+  - skill
+  - plugin
+  - mdx
+  - wordpress
+  - multilingual
+  - hreflang
+  - flow-framework
+  - discourse-research
