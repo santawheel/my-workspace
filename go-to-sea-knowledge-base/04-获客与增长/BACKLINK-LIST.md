@@ -1,8 +1,8 @@
-# SantaWheel 外链清单（真实提交台账）
+# 圣诞节抽签器 外链清单（真实提交台账）
 
 - 数据来源：`.backlink/ledger.json`（逐条提交记录，共 118 条）
 - 统计时间：2026-11-26（Asia/Shanghai）
-- 口径：**主清单** = 明确以 SantaWheel 为对象的 33 条；**双产品** 5 条（同一表单同时提交了 SnapByFace 与 SantaWheel）；其余为其他产品，见附录
+- 口径：**主清单** = 明确以 圣诞节抽签器 为对象的 33 条；**双产品** 5 条（同一表单同时提交了 SnapByFace 与 圣诞节抽签器）；其余为其他产品，见附录
 
 ## 一、总览
 
@@ -27,11 +27,11 @@
 | www.producthunt.com | https://www.producthunt.com/products/santawheel | 2026-11-17 | 2026-11-17: 核验确认已按计划于 2026-11-10 上线（页面显示 Launched 7d ago）。当前 1 赞、1 条评论（maker 自己那条），无外部互动。 |
 | kbin.melroy.org | https://kbin.melroy.org/m/tech/p/829213 | 2026-11-17 | 2026-11-17: 用户截图确认 —— 帖子已在 m/tech 发布（2 赞），URL https://kbin.melroy.org/m/tech/p/829213；另收到用户 Edges 评论询问「能否每人抽两个名字」。 |
 | dev.to | https://dev.to/xiaohongaiweno/building-a-secret-santa-draw-in-nextjs-derangements-hmac-links-and-not-leaking-emails-38b | 2026-11-15 | 2026-11-15: 技术稿已发布（账号 xiaohongaiweno / kaka）。文末加了一段指向 https://santawheel.com 的链接，实测 rel="noopener noreferrer"，**dofollow**，已抓取确认 200。标签 nextjs/security/webdev/typescript。 |
-| quora.com | https://www.quora.com/Whats-the-best-Secret-Santa-generator/answer/Deng-Xiaohong | 2026-11-15 | 2026-11-15: 已在问题 "What's the best Secret Santa generator?" 下发布回答（账号 Deng Xiaohong，已登录无需重新登录）。回答给出三条选购标准 + Elfster/DrawNames/SantaWheel 对比，Quora 外链 nofollow。 |
+| quora.com | https://www.quora.com/Whats-the-best-Secret-Santa-generator/answer/Deng-Xiaohong | 2026-11-15 | 2026-11-15: 已在问题 "What's the best Secret Santa generator?" 下发布回答（账号 Deng Xiaohong，已登录无需重新登录）。回答给出三条选购标准 + Elfster/DrawNames/圣诞节抽签器 对比，Quora 外链 nofollow。 |
 | mumsnet.com | https://www.mumsnet.com/talk/christmas/5455923-your-ideal-secret-santa-gifts?reply=155942495 | 2026-11-15 | 2026-11-15: 在 Christmas 板 "Your ideal Secret Santa Gifts" 帖下回复，账号 MerryUser，回复数 11→12，含 santawheel.com 链接。curl 直取返回 403（Cloudflare 挡爬虫），以后台可见页面为证。 |
-| quora.com | https://www.quora.com/How-do-you-organize-a-Secret-Santa-at-work/answer/Deng-Xiaohong | 2026-11-15 | 2026-11-15: 第二篇回答 "How do you organize a Secret Santa at work?"，角度为预算/日期/排除/保密四项决策，末尾提 SantaWheel 一次。nofollow。 |
+| quora.com | https://www.quora.com/How-do-you-organize-a-Secret-Santa-at-work/answer/Deng-Xiaohong | 2026-11-15 | 2026-11-15: 第二篇回答 "How do you organize a Secret Santa at work?"，角度为预算/日期/排除/保密四项决策，末尾提 圣诞节抽签器 一次。nofollow。 |
 | news.ycombinator.com | https://news.ycombinator.com/item?id=50496929 | 2026-11-14 | 2026-11-14: Show HN 已发布 — 标题 "Show HN: Free Secret Santa generator with exclusion rules, no signup"，指向 https://santawheel.com，账号 dengxiaohongaik。链接型提交（无正文），HN 外链 nofollow。 |
-| saashub.com | https://www.saashub.com/free-no-sign-up | 2026-11-12 | 2026-11-12: 用户已在后台把产品名改为 SantaWheel，页面标题变为「Is SantaWheel good?」，H1「SantaWheel Reviews and Details」，正文含官网链接。遗留问题 3 个：(1) URL slug 仍是 /free-no-sign-up，疑不可改；(2) 标签误标 Open Source，SantaWheel 非开源，需改；(3) 官网跳 |
+| saashub.com | https://www.saashub.com/free-no-sign-up | 2026-11-12 | 2026-11-12: 用户已在后台把产品名改为 圣诞节抽签器，页面标题变为「Is 圣诞节抽签器 good?」，H1「圣诞节抽签器 Reviews and Details」，正文含官网链接。遗留问题 3 个：(1) URL slug 仍是 /free-no-sign-up，疑不可改；(2) 标签误标 Open Source，圣诞节抽签器 非开源，需改；(3) 官网跳 |
 
 ## 已排期，等待上线（2）
 
@@ -46,20 +46,20 @@
 |---|---|---|---|
 | aisotools.com | https://aisotools.com/submit/success | 2026-11-13 | browser_use 成功提交。Category=Productivity（手动选非 AI 类目），真邮箱，Free $0 tier。 |
 | launch.ignlab.net | https://launch.ignlab.net/submit.html | 2026-11-12 | 2026-11-12: 浏览器填表提交（含算术验证题 8+4），分类 Productivity/Web、Pricing Free、平台 Web。 |
-| alternativeto.net | https://alternativeto.net/software/santawheel/ | 2026-11-11 | 2026-11-11: 用户手动登录后由我提交 SantaWheel。回执原文 "Your submission is waiting to be reviewed"，条目已生成：https://alternativeto.net/software/santawheel/ 。无验证码、无付费。注意：站方明示待审队列有数千个应用，多数长时间不会被审阅，通过时间不可控。 |
-| launchingnext.com | https://www.launchingnext.com/submit/ | 2026-11-11 | 2026-11-11: 浏览器提交 SantaWheel 成功，跳转 https://www.launchingnext.com/thanks/?i=178765 。表单填写：headline="Free Secret Santa generator with exclusion rules"，funding=side project，marketing_budget=$0，email=dengx |
-| getbannerbid.com | https://getbannerbid.com/directory/submit | 2026-11-11 | 2026-11-11: 用户指定提交 getbannerbid.com/directory/submit。提交时回执 "This website has already been submitted. It may be awaiting review or already listed."。核查 /directory 页面确认 SantaWheel 已在列，描述 "Free Secret San |
+| alternativeto.net | https://alternativeto.net/software/santawheel/ | 2026-11-11 | 2026-11-11: 用户手动登录后由我提交 圣诞节抽签器。回执原文 "Your submission is waiting to be reviewed"，条目已生成：https://alternativeto.net/software/santawheel/ 。无验证码、无付费。注意：站方明示待审队列有数千个应用，多数长时间不会被审阅，通过时间不可控。 |
+| launchingnext.com | https://www.launchingnext.com/submit/ | 2026-11-11 | 2026-11-11: 浏览器提交 圣诞节抽签器 成功，跳转 https://www.launchingnext.com/thanks/?i=178765 。表单填写：headline="Free Secret Santa generator with exclusion rules"，funding=side project，marketing_budget=$0，email=dengx |
+| getbannerbid.com | https://getbannerbid.com/directory/submit | 2026-11-11 | 2026-11-11: 用户指定提交 getbannerbid.com/directory/submit。提交时回执 "This website has already been submitted. It may be awaiting review or already listed."。核查 /directory 页面确认 圣诞节抽签器 已在列，描述 "Free Secret San |
 | www.anoox.com | https://www.anoox.com/add_for_indexing_free.php | 2026-11-09 | 2026-11-09: completed step 2 "Site Meta Indexing" (submit_confirm.php?w=202611886432458). Topic=XMAS Holidays & Gifts, 6 keywords, worldwide target; result page aaasub_meta.php shows "Meta Indexing Do |
-| noisedaohang.netlify.app | https://noisedaohang.netlify.app/tougao/ | 2026-11-09 | 2026-11-09: 评论式投稿提交成功，留言计数 7952→7953，页面已显示 SantaWheel（https://santawheel.com）。 |
+| noisedaohang.netlify.app | https://noisedaohang.netlify.app/tougao/ | 2026-11-09 | 2026-11-09: 评论式投稿提交成功，留言计数 7952→7953，页面已显示 圣诞节抽签器（https://santawheel.com）。 |
 | twelve.tools | https://twelve.tools/submit-your-tool | 2026-11-09 | 2026-11-09: 提交后立即 live，listing https://twelve.tools/santawheel；管理链接 https://twelve.tools/edit?hash=aigylbw0182bp7tb069g；santawheel.com 页脚 badge 已上线。 |
-| pitchwall.co | https://pitchwall.co/product/submit?plan=free | 2026-11-08 | Free Launch plan (DR70 do-follow per site copy, 30-day homepage wait). Product created and public page live: https://pitchwall.co/product/santawheel-secret-santa-generator returns article 'SantaWheel  |
+| pitchwall.co | https://pitchwall.co/product/submit?plan=free | 2026-11-08 | Free Launch plan (DR70 do-follow per site copy, 30-day homepage wait). Product created and public page live: https://pitchwall.co/product/santawheel-secret-santa-generator returns article '圣诞节抽签器  |
 | www.linkcentre.com | https://www.linkcentre.com/get-started/create/?from=addurl&url=https%3A%2F%2Fsantawheel.com | 2026-11-08 | Account created (username santawheel, email dengxiaohongaikimi@gmail.com, country cn). Title 'Effortless Secret Santa Generator - No Sign-Up Needed', description 580 chars, category Gift Exchange Even |
 
 ## 已提交，页面待审核（1）
 
 | 站点 | 提交/落地链接 | 日期 | 审核状态 |
 |---|---|---|---|
-| firstlook.tools | https://firstlook.tools/dashboard/profile | 2026-11-14 | SUBMITTED. Dashboard shows SantaWheel card: Pending Review ／ Free ／ #Productivity. Dofollow check passed after FirstLook badge was added to santawheel.com footer. |
+| firstlook.tools | https://firstlook.tools/dashboard/profile | 2026-11-14 | SUBMITTED. Dashboard shows 圣诞节抽签器 card: Pending Review ／ Free ／ #Productivity. Dofollow check passed after FirstLook badge was added to santawheel.com footer. |
 
 ## 已联系 / 草稿（1）
 
@@ -86,26 +86,26 @@
 
 | 站点 | 提交/落地链接 | 日期 | 跳过原因 |
 |---|---|---|---|
-| theresanaiforthat.com | https://theresanaiforthat.com/launch/ | 2026-11-13 | 2026-11-13: 站方只接受 AI tools、MCPs、GPTs 等；SantaWheel 非 AI 产品，不适格，未提交。 |
-| toolify.ai | https://www.toolify.ai/submit | 2026-11-13 | 2026-11-13: Toolify 为 AI 工具目录，SantaWheel 非 AI 产品，不适格；且提交页为 $99 付费。未提交。 |
+| theresanaiforthat.com | https://theresanaiforthat.com/launch/ | 2026-11-13 | 2026-11-13: 站方只接受 AI tools、MCPs、GPTs 等；圣诞节抽签器 非 AI 产品，不适格，未提交。 |
+| toolify.ai | https://www.toolify.ai/submit | 2026-11-13 | 2026-11-13: Toolify 为 AI 工具目录，圣诞节抽签器 非 AI 产品，不适格；且提交页为 $99 付费。未提交。 |
 | soft112.com | https://www.soft112.com/ | 2026-11-11 | 2026-11-11: DNS 解析失败（soft112.com / www.soft112.com 均 Errno 8），站点已下线，不再跟进。 |
 | turbo0.com | https://turbo0.com | 2026-11-10 | 2026-11-10: 免费档需 Ahrefs DR>10 + 站内 badge。已点 "Verify DR & badge first"，返回 "The free plan requires an Ahrefs Domain Rating above 10. Ahrefs reports DR 0 for santawheel.com." → Verification failed。付费档 $2 |
 | shipstry.com | https://shipstry.com/submit | 2026-11-10 | 2026-11-10: Step1 完整填好；Step2 选 Harbor 免费档后所有 ship week 均 FULL，Voyage $16.90 付费档拒绝。 |
-| www.allaboutai.com | https://www.allaboutai.com/submit/ | 2026-11-09 | 2026-11-09: 不提交 SantaWheel——该站为 AI 工具目录，SantaWheel 非 AI 产品，按站方规则会被拒。 |
+| www.allaboutai.com | https://www.allaboutai.com/submit/ | 2026-11-09 | 2026-11-09: 不提交 圣诞节抽签器——该站为 AI 工具目录，圣诞节抽签器 非 AI 产品，按站方规则会被拒。 |
 
 ## 二、双产品记录（5）
 
 | 站点 | 提交/落地链接 | 日期 | 状态 · 说明 |
 |---|---|---|---|
-| indiehackers.com | https://www.indiehackers.com/product/santawheel | 2026-11-13 | live · 2026-11-13: Publish 后页面跳转至 /product/santawheel，标题 SantaWheel - Indie Hackers，短描述、Founder、VISIT SANTAWHEEL.COM 外链均已呈现，进度 71%。 |
-| launchboosts.com | https://launchboosts.com/submit | 2026-11-13 | live · SnapByFace LIVE (launchboosts.com/project/snapbyface + submit/snapbyface/result). SantaWheel LIVE (launchboosts.com/project/santawheel + submit/santaw |
-| firstlook.tools | https://firstlook.tools/submit | 2026-11-13 | blocked · 2026-11-13: SnapByFace + SantaWheel both blocked. Form fills fine (manual fill works, AI autofill=login but manual does not), JS canvas.toBlob injects |
+| indiehackers.com | https://www.indiehackers.com/product/santawheel | 2026-11-13 | live · 2026-11-13: Publish 后页面跳转至 /product/santawheel，标题 圣诞节抽签器 - Indie Hackers，短描述、Founder、VISIT SANTAWHEEL.COM 外链均已呈现，进度 71%。 |
+| launchboosts.com | https://launchboosts.com/submit | 2026-11-13 | live · SnapByFace LIVE (launchboosts.com/project/snapbyface + submit/snapbyface/result). 圣诞节抽签器 LIVE (launchboosts.com/project/santawheel + submit/santaw |
+| firstlook.tools | https://firstlook.tools/submit | 2026-11-13 | blocked · 2026-11-13: SnapByFace + 圣诞节抽签器 both blocked. Form fills fine (manual fill works, AI autofill=login but manual does not), JS canvas.toBlob injects |
 | www.uneed.best | https://www.uneed.best/submit-a-tool | 2026-11-11 | submitted · 2026-11-11: 查重确认 SnapByFace 已存在 listing https://www.uneed.best/tool/snapbyface（页面标题 "SnapByFace: Launching Soon on Uneed"），历史已提交，本轮不重复提交。santawheel 在该 |
 | fazier.com | https://fazier.com/launches/santawheel | 2026-11-09 | submitted · 2026-11-09: Free 档提交完成，排期 2026-11-10 上线。SnapByFace 在 Fazier 已有 listing（https://fazier.com/launches/snapbyface），未重复提交。 |
 
 ## 附录：其他产品记录（69）
 
-这些是 SnapByFace 等产品的提交，仅供查重参考，不计入 SantaWheel 外链。
+这些是 SnapByFace 等产品的提交，仅供查重参考，不计入 圣诞节抽签器 外链。
 
 状态分布：submitted 24，blocked 23，rejected 13，candidate 6，drafted 2，email-verified-pending-review 1
 
